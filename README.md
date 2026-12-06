@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Kelvin (Xiaoming Yi) 👋
 
-<!--
-**sunnyyxm-hub/sunnyyxm-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie creator building **PeekPaw** — AI pet content and custom live wallpapers for pet lovers.
 
-Here are some ideas to get you started:
+- 🎬 I publish original AI cat/dog animation shorts and test wordless slapstick formats across YouTube, TikTok, Instagram, Facebook, Threads and X
+- 🐾 PeekPaw turns a fan's pet photo into a custom live lock-screen wallpaper: [peekpaw.pet](https://peekpaw.pet/)
+- 🛠️ I build my own tooling for content production, publishing and analytics — site automation, media pipelines and dashboards
+- 🤖 Currently exploring Grok Imagine, Grok Build and the Grok API for character-consistent pet animation and production workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Find my work
+- 🌐 [PeekPaw — custom pet live wallpapers](https://peekpaw.pet/)
+- ▶️ [YouTube @peekpawpet](https://www.youtube.com/@peekpawpet)
+- 🐦 [X @peekpawpet](https://x.com/peekpawpet)
+- 🎨 [Fiverr — custom pet live wallpaper](https://www.fiverr.com/peekpaw/create-a-custom-pet-live-photo-lock-screen-wallpaper)
